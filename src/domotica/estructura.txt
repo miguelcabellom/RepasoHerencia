@@ -1,0 +1,71 @@
+-----------------------
+Dispositivo implements compareTo
+-----------------------
+# nombreComercial, marca	: String
+# precio					: double
+# encendido					: boolean = false
++ encender(), apagar()
++ toString()
++ equals()  nombreComercial, marca
++ compareTo()  precio
+
+
+-----------------------
+interface Ajustable
+-----------------------
++ subirNivel(), bajarNivel()
++ getNivel()
+
+
+-----------------------
+interface Alerta
+-----------------------
++ activarAlerta(), desactivarAlerta()
++ getAlerta()
+
+
+--------------------------
+Altavoz extends Dispositivo implements Ajustable
+-----------------------
+- NIVEL_VOLUMEN		: int = 5
+- nombreAsistente	: String
+- volumen			: int = 30
++ subirNivel(), bajarNivel()
++ toString()
+-----------------------
+El volumen no puede bajar de 0 ni subir de 100
+
+
+-----------------------
+Luz extends Dispositivo implements Ajustable
+-----------------------
+- NIVEL_BRILLO		: int = 10
+- color				: String
+- brillo			: int = 50
++ subirNivel(), bajarNivel()
++ toString()
+-----------------------
+El brillo no puede bajar de 0 ni subir de 100
+
+
+-----------------------
+Termostato extends Dispositivo implements Alerta
+-----------------------
+- enum modos { Auto, Manual, Pro }
+- temperatura		: double
+- modo				: modos
+- alerta			: boolean = false
++ cambiarModo()
++ toString()
+
+
+-----------------------
+Camara extends Dispositivo implements Alerta
+-----------------------
+- resolucion		: int
+- grabando			: boolean
+- alerta			: boolean = false
++ iniciarGrabacion(), detenerGrabacion()
++ toString()
+
+
